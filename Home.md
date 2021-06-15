@@ -1,5 +1,8 @@
 Welcome to the NotStockWatcher wiki!
 
+Table of Contents
+[My Awesome Wiki](WireFrame.md)
+
 Here we will discuss the project plan:
 
 ## One-Pager
