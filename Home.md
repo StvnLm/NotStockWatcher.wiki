@@ -1,10 +1,8 @@
 Welcome to the NotStockWatcher wiki!
 
-Table of Contents
-[My Awesome Wiki](WireFrame.md)
+<br>
 
-Here we will discuss the project plan:
-
+<h1>Project Plan</h1>
 ## One-Pager
 We want to create a web application that shows senators' stock trading activity, allowing our users to use that information to make beneficial stock purchasing decisions.
 
@@ -20,5 +18,9 @@ After this is built, we can expand to creating:
 - An automated newsletter which emails users who have signed up with the latest info. 
 - We can also explore automated posting of results to social media (insta, tiktok, twitter, etc).
 
+***
+
+**Table of Contents**
+* [Wire Frame](https://github.com/StvnLm/NotStockWatcher/wiki/WireFrame)
 
 
