@@ -1,3 +1,3 @@
 [[UML.jpg]]
 <br>
-[Download UML](UML.drawio)
+[Download Draw.IO UML file](UML.drawio)
