@@ -3,7 +3,7 @@ Welcome to the NotStockWatcher wiki!
 <br>
 
 <h1>Project Plan</h1>
-## One-Pager
+<h2>One Pager</h2>
 We want to create a web application that shows senators' stock trading activity, allowing our users to use that information to make beneficial stock purchasing decisions.
 
 We want to give users the ability to slice and dice the data however they want; 
