@@ -24,7 +24,7 @@ TO DO: Draft database relationship diagram
 ### E2E testing
 * Task 1: Test end-to-end functionality of the site w/ Selenium (?)
 
-# Testing:
+Testing notes:
 * https://docs.djangoproject.com/en/3.2/topics/testing/tools/
 * https://docs.djangoproject.com/en/3.2/topics/testing/overview/
 * https://www.guru99.com/selenium-python.html#:~:text=Python%20language%20is%20used%20with,variation%20in%20their%20browser's%20design
