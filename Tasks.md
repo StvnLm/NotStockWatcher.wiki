@@ -16,6 +16,10 @@ TO DO:
 * Task 3: Create a python script to generate stock % return and net return for a portfolio of stocks
 * Task 4: Create a basic HTML page for displaying stock performance (basic - minimal styling)
 
+### Styling and integration
+* Task 1: Develop the HTML/CSS styling for Senator webpage for better functionality and UI
+* Task 2: Develop HTML/CSS styling for StockTicker webpage for better functionality and UI
+
 ### Testing Senator App
 * Task 1: Create acceptance tests for Senator app, to ensure the Senator app is working as expected
 
