@@ -1,28 +1,28 @@
 ### Design and Planning
-TODO: Draft up the UI for the web pages
-TODO: Draft database relationship diamgram
+1. TODO: Draft up the UI for the web pages
+1. TODO: Draft database relationship diagram
 
 ### Senator App
-Task 1: Create a database model to store Senator information and Senator stock portfolio information
-Task 2: Create a python script to pull Senator information from Senator Stock Watch REST API
-Task 3: Store Senator information in database
-Task 4: Create a base HTML template - (basic - minimal styling)
-Task 5: Create Senator HTML template (basic - minimal styling)
+* Task 1: Create a database model to store Senator information and Senator stock portfolio information
+* Task 2: Create a python script to pull Senator information from Senator Stock Watch REST API
+* Task 3: Store Senator information in database
+* Task 4: Create a base HTML template - (basic - minimal styling)
+* Task 5: Create Senator HTML template (basic - minimal styling)
 
 ### StockTicker App
-Task 1: Create a database model to store stock information
-Task 2: Create a python script to pull Stock Tracker information from Yahoo
-Task 3: Create a python script to generate stock % return and net return for a portfolio of stocks
-Task 4: Create a basic HTML page for displaying stock performance (basic - minimal styling)
+* Task 1: Create a database model to store stock information
+* Task 2: Create a python script to pull Stock Tracker information from Yahoo
+* Task 3: Create a python script to generate stock % return and net return for a portfolio of stocks
+* Task 4: Create a basic HTML page for displaying stock performance (basic - minimal styling)
 
 ### Testing Senator App
-Task 1: Create acceptance tests for Senator app  
+* Task 1: Create acceptance tests for Senator app  
 
 ### Testing StockTicker App
-Task 1: Create acceptance tests for StockTicker app 
+* Task 1: Create acceptance tests for StockTicker app 
 
 ### E2E testing
-Task 1: Test end-to-end functionality of the site w/ Selenium (?)
+* Task 1: Test end-to-end functionality of the site w/ Selenium (?)
 
 # Testing:
 * https://docs.djangoproject.com/en/3.2/topics/testing/tools/
