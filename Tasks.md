@@ -16,13 +16,13 @@ TO DO: Draft database relationship diagram
 * Task 4: Create a basic HTML page for displaying stock performance (basic - minimal styling)
 
 ### Testing Senator App
-* Task 1: Create acceptance tests for Senator app  
+* Task 1: Create acceptance tests for Senator app, to ensure the Senator app is working as expected
 
 ### Testing StockTicker App
-* Task 1: Create acceptance tests for StockTicker app 
+* Task 1: Create acceptance tests for StockTicker app, to ensure the StockTicker app is working as expected
 
 ### E2E testing
-* Task 1: Test end-to-end functionality of the site w/ Selenium (?)
+* Task 1: Test end-to-end functionality of the site w/ Selenium (?), to ensure the website is working end-to-end as a user
 
 Testing notes:
 * https://docs.djangoproject.com/en/3.2/topics/testing/tools/
