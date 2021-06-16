@@ -7,8 +7,8 @@ TO DO:
 * Task 1: Create a database model to store Senator information and Senator stock portfolio information
 * Task 2: Create a python script to pull Senator information from Senator Stock Watch REST API
 * Task 3: Store Senator information in database
-* Task 4: Create a base HTML template - (basic - minimal styling)
-* Task 5: Create Senator HTML template (basic - minimal styling)
+* Task 4: Create a base HTML template (basic page /w minimal styling)
+* Task 5: Create Senator HTML template (basic page w/ minimal styling)
 
 ### StockTicker App
 * Task 1: Create a database model to store stock information
