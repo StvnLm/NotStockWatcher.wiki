@@ -1,6 +1,6 @@
 ### Design and Planning
-1. TODO: Draft up the UI for the web pages
-1. TODO: Draft database relationship diagram
+TO DO: Draft up the UI for the web pages
+TO DO: Draft database relationship diagram
 
 ### Senator App
 * Task 1: Create a database model to store Senator information and Senator stock portfolio information
