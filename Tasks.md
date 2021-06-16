@@ -1,5 +1,4 @@
 ### Design and Planning
-TO DO: 
 * Draft up the UI for the web pages
 * Draft database relationship diagram
 
