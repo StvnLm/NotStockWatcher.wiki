@@ -3,3 +3,6 @@ Project Idea
 
 How to build a project
 - https://www.reddit.com/r/learnprogramming/comments/lfxwa4/how_to_plan_and_build_a_project/
+
+Building a stock portfolio in Excel
+- https://www.youtube.com/watch?v=D44EDant0rs
